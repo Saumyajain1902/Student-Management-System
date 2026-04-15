@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A professional student records management system with persistent storage, featuring add, update, delete, and display operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
